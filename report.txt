@@ -1,0 +1,2244 @@
+CS303 - PROGRAM 8: TV SHOW REPORT
+Durations are listed in years.
+A: This new show was added to the map: Tomorrow with the duration of 63 years.
+A: This new show was added to the map: Yesterday with the duration of 63 years.
+D: Deleted item Today from the map.
+
+K: DURATION KEYS
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+34
+35
+38
+39
+40
+41
+42
+44
+46
+48
+50
+53
+61
+63
+
+P: COMPLETE TV SHOW MAP
+Duration: 0 years
+    W*A*L*T*E*R
+    The Phred on Your Head Show
+    Wonderbug
+    Fox Online
+    Rita Cosby: Live & Direct
+    Pain Clinic
+    Moron Life
+    The Journal Editorial Report
+    Trailside
+    CNN Daybreak
+    Scarborough Country
+    Detroit Sports Report
+    Get the Message
+    ESPNU Inside the Polls
+    ESPNU Coaches Spotlight
+    Tucker
+    JBTV
+    WWE Heat
+    The Sports Reporters
+    Monday Night Countdown
+    Football Friday
+    Number 1 Single
+    WCW WorldWide
+    Kung Faux
+    Animal Cops: Phoenix
+    The Hot List
+    Bulls & Bears
+    ESPNews Gametime
+    Weekends with Maury and Connie
+    NHL 2Night
+    Big Monday
+    Mo'Nique's Fat Chance
+    Room Raiders
+    Tom Green's House Tonight
+    Shaquille
+    Parental Control
+    The News with Brian Williams
+    Fox & Friends
+    America This Morning
+    World News Now
+    Nick Rocks
+    Slime Time Live
+    Emergency Vets
+    Our Place
+    Cinematech
+    Club Mario
+    Laff-a-Lympics
+    Wild & Crazy Kids
+    ESPN DayGame
+    What's the Story
+    Give-n-Take
+    The Zimmer Twins
+    Power Lunch
+    SlamTV!
+    quiznation
+    El Amor no Tiene Precio
+    Saturday Primetime
+    NewsEdge at 11
+    Mission Man Band
+    SCARED!
+    Headline Prime
+    Crimetime
+    30 Days Til I'm Famous
+    InZer0
+    Hard Copy
+    Turn Up the Heat with G. Garvin
+    Squawk on the Street
+    Las Brujas de South Beach
+    Mr. Conductor's Thomas Tales
+    The Daily Buzz
+    The Site
+    College GameNight
+    First Take
+    Sunset Tan
+    Play2Win
+    The Diamond Head Game
+    Morning Express with Robin Meade
+    NASCAR Countdown
+    American Detective
+    Blankety Blanks
+    Thursday Night Showcase
+    MSNBC at the Movies
+    Weird U.S.
+    Squawk Box
+    Reverb
+    VH1 Classic 120 Minutes
+    Artstar
+    Studio B with Shepard Smith
+    LAPD: Life on the Beat
+    Rox
+    Selena ¡VIVE!
+    The Magic Window
+    Weekend Live
+    Surviving Urban Disasters
+    The Beltway Boys
+    ESPNU Recruiting Insider
+    All Around Performance Horse Weekly
+    What's Going On
+    Free 4 All
+    The Wedding Album
+    Friday Night Slimetime
+    50 Greatest Game Shows of All Time
+    The Moxy Show
+    High School Showcase
+    Monday Night Baseball
+    Creature Double Feature
+    American Idol Extra
+    Sunday NFL Countdown
+    CD USA
+    Set for Life
+    PINAGMULAN: The Journey Home
+    College University
+    Your Business
+    Back in the Day
+    Cashin' In
+    WWE Byte This!
+    Bargain Hunters
+    The Most with Alison Stewart
+    Vagabond 7
+    Fox Report
+    Desafio de Estrellas
+    60 Minutes II
+    Canapé
+    Fox News Live
+    NASCAR Victory Lane
+    Whew!
+    Forbes on Fox
+    The Floppy Show
+    NewsNight with Aaron Brown
+    Sunday Night Sex Show
+    Gulf Coast Congressional Report
+    Cash and Carry
+    MLS ExtraTime
+    Take the Cake
+    The Family Game
+    Play Your Hunch
+    Horizonte
+    Missing Link
+    Unscripted with Chris Connelly
+    Hardwood Classics
+    La Traición
+    Lou Dobbs Tonight
+    Funday PawPet Show
+    Marina
+    Shadows
+    Cavuto on Business
+    Tenko and the Guardians of the Magic
+    Faith Under Fire
+    Monster Sunday School
+    Imus in the Morning
+    ABC 2000 Today
+    Hanna–Barbera's World of Super Adventure
+    The Pat Sajak Show
+    Iranican
+    Mad Money
+    Hannity's America
+    NASCAR Inside Nextel Cup
+    Where the Hell Are We and What Day Is It... This Is Static-X
+    Wednesday Night Hoops
+    Jacqueline Susann's Open Door
+    A Star Spangled Salute
+    Arena Football League on ESPN
+    100 Biggest Weather Moments
+    Live Hot Puppet Chat
+    ESPN Major League Baseball
+    Design e2
+    Kudlow & Cramer
+    Computer Doctor
+    Washington Journal
+    Conservative Roundtable
+    The Lawrence Welk Show
+    Peachdale
+    The Better Sex
+    Fridays
+    Paul Dixon Show
+    Amazing Vacation Homes
+    Turkey Television
+    Boxing from St. Nicholas Arena
+    Night Tracks
+    Fearless Music
+    7 Days
+    Gay USA
+    Mad Scientist
+    The Wendy Barrie Show
+    Winning Lines
+    The Edge
+    Pop! Goes the Country
+    The Edwin J. Hill Social Club
+    12 Corazones
+    The Kudlow Report
+    Live on Tape
+    Closing Bell
+    The Cross-Wits
+    Business Center
+    Poolside Chats
+    Fox News Watch
+    Horizon
+    Sunday Night Baseball
+    Beyond Our Control
+    The Uncle Al Show
+    Friday Night Premiere Thunder
+    News to Me
+    Tweety's High-Flying Adventure
+    MLS Primetime Thursday
+    Pyramid
+    Market Wrap
+    Attitudes
+    Serving Through Science
+    ¿Quién Tiene la Razón?
+    Foreign Exchange
+    DuMont Evening News
+    The Friendly Giant
+    NASCAR on ESPN
+    Hollywood A Go-Go
+    The George Michael Sports Machine
+    DuMont Royal Theater
+    Saga of Western Man
+    Nanna's Cottage
+    On the Record w/ Greta Van Susteren
+    Soap Talk
+    Vas o No Vas
+    Trato Hecho
+    FSN Baseball Report
+    Worldwide Exchange
+    NBA Shootaround
+    Steven's Untitled Rock Show
+    Swingin' Time
+    The Magic Cottage
+    The Krofft Supershow
+    Travel the Road
+    SpeakOut
+    The Krypton Factor
+    Drudge
+    MSNBC Doc Block
+    Child's Play
+    Bill Bellamy's Who's Got Jokes?
+    MLS Soccer Saturday
+    The Big Story
+    ESPN College Football Saturday Primetime
+    Super Tuesday
+    The Fitness Show
+    Christmas with the Dickinsons
+    It's Your Chance of a Lifetime
+    CNN Newsroom
+    The Call
+    Objetivo Fama
+    Finders Keepers
+    Forza Motorsport Showdown
+    Buchanan & Press
+    Rick and Bubba
+    American Chronicles
+    The Fred Waring Show
+    Nickelodeon Splat!
+    NBA on ABC
+    Breaking Up Is Hard to Do
+    Special Report with Bret Baier
+    Rocky King detective
+    Car Crazy
+    Rogue Nature
+    The Hollywood Game
+    The Big Spin
+    War Stories with Oliver North
+    2 Minute Drill
+    CNN Live Today
+    The Live Desk
+    DaySide
+    The Cost of Freedom
+Duration: 1 years
+    Clerks
+    Star Wars: Droids
+    Dolly
+    Angela's Eyes
+    Time Warp Trio
+    Adventures of Sonic the Hedgehog
+    Match Game
+    Planet of the Apes
+    Presidio Med
+    Hawaii
+    Fievel's American Tails
+    NBA on TNT
+    Strictly Sex with Dr. Drew
+    Hardball with Chris Matthews
+    The Time Tunnel
+    Space Sentinels
+    Ink
+    Dark Skies
+    Saved
+    Fantasy Island
+    Under One Roof
+    Titans
+    Just for Kicks
+    Fantastic Four: World's Greatest Heroes
+    Britney and Kevin: Chaotic
+    Pasadena
+    Head Cases
+    Fernwood 2 Night
+    Chuck Norris: Karate Kommandos
+    Gerhard Reinke's Wanderlust
+    Can't Get a Date
+    Now and Again
+    Declassified
+    Bonds on Bonds
+    Freddie
+    The Gallant Men
+    The Flash
+    $25 Million Dollar Hoax
+    Big Day
+    The Mike O'Malley Show
+    Mortal Kombat: Conquest
+    USA Network Thursday Night Baseball
+    Korgoth of Barbaria
+    Runaway
+    Inhumanoids
+    So Little Time
+    Fearless
+    The Adventures of the Galaxy Rangers
+    Point Pleasant
+    American Gothic
+    Perversions of Science
+    The Geena Davis Show
+    The Nine
+    Sealab 2020
+    Cain's Hundred
+    Patent Bending
+    The Knights of Prosperity
+    Starcade
+    Teen Angel
+    Teachers
+    Stark Raving Mad
+    Eureeka's Castle
+    WCW Pro
+    Weinerville
+    Beyond Westworld
+    Call to Greatness
+    The Adventures of Sam & Max: Freelance Police
+    Unan1mous
+    The Buzz on Maggie
+    Father of the Pride
+    Texas Ranch House
+    The Class
+    The Evidence
+    Saturday Night's Main Event
+    Nobody's Watching
+    Living with Lydia
+    My Little Pony Tales
+    Higher Ground
+    Medical Investigation
+    Rainbow Brite
+    My World and Welcome to It
+    Gameshow Marathon
+    That's My Bush!
+    Hammerman
+    Proof Positive
+    Battlestar Galactica
+    Ryan's Hope
+    3-South
+    Profit
+    The Black Donnellys
+    Batfink
+    Animal Cops: San Francisco
+    Moolah Beach
+    The Psychiatrist
+    John Doe
+    Hypernauts
+    Justice
+    Love on a Rooftop
+    Rollergirls
+    Gilligan's Planet
+    Life on a Stick
+    The New Odd Couple
+    Standoff
+    Concentration
+    Whoopi
+    SportsCenter
+    The Ben Stiller Show
+    Maybe It's Me
+    Threat Matrix
+    8th & Ocean
+    The Oprah Winfrey Show
+    Lidsville
+    Sabrina: The Animated Series
+    Line of Fire
+    Guiding Light
+    Caprica
+    American Dreamer
+    The Betty White Show
+    Pope John Paul II
+    Temple Houston
+    Gadget Boy & Heather
+    Captain Video and His Video Rangers
+    Kratts' Creatures
+    Gabriel's Fire
+    Broadway Open House
+    The Archie Show
+    The Ghost Busters
+    Wacky Races
+    The Secret Adventures of Jules Verne
+    Supertrain
+    I Love the '90s
+    Strange Love
+    I Love the '80s
+    Hollywood Squares
+    Behind the Music
+    Jonny Quest
+    Groovie Goolies
+    Wild Square
+    Loving
+    Raw Toonage
+    The Mary Tyler Moore Hour
+    The O'Reilly Factor
+    Bourbon Street Beat
+    The 13 Ghosts of Scooby-Doo
+    Tabitha
+    The Girl from U.N.C.L.E.
+    The Flintstone Comedy Hour
+    Tenspeed and Brown Shoe
+    Birdman and the Galaxy Trio
+    Ozzie's Girls
+    Three's a Crowd
+    Remote Control
+    George Burns Comedy Week
+    United States
+    John from Cincinnati
+    A Man Called Hawk
+    The Greatest Adventure: Stories from the Bible
+    The Doctors
+    Beach Girls
+    The Law & Harry McGraw
+    High Rollers
+    Karen Sisco
+    Mike & Mike
+    Tenacious D
+    American Eats
+    My So-Called Life
+    'Til Death Do Us Part: Carmen and Dave
+    New Amsterdam
+    H.E.L.P.
+    Silver Surfer
+    Wrestling Society X
+    The Great Adventure
+    Ford Star Jubilee
+    Free Stuff
+    Wicked Wicked Games
+    Benji, Zax & the Alien Prince
+    The Great American Dream Vote
+    Garrison's Gorillas
+    The Avengers: United They Stand
+    Maui Fever
+    Flash Gordon
+    Bionic Woman
+    Black Scorpion
+    All About You
+    Life with Lucy
+    The Return of Jezebel James
+    Storybook Squares
+    The Real Wedding Crashers
+    Life Is Wild
+    Goodnight Burbank
+    He Said, She Said
+    Viva Laughlin
+    Pointman
+    Generations
+    Rescue 77
+    Mighty Ducks: The Animated Series
+    Square Pegs
+    Hilary Duff: This Is Now
+    Cosmos: A Personal Voyage
+    Threshold
+    Kidnapped
+    The Adventures of Brisco County, Jr.
+    Time Machine
+    Firefly
+    Birds of Prey
+    Earth 2
+    Crumbs
+    The Future Is Wild
+    Six Degrees
+    Trollz
+    The Bedford Diaries
+    USA Up All Night
+    Dog Bites Man
+    Lost
+    Playing It Straight
+    Gidget
+    Little Rosey
+    The Crocodile Hunter Diaries
+    PlayMania
+    The Weird Al Show
+    Quark
+    The Legend of Zelda
+    Final Fu
+    Stephen King's Kingdom Hospital
+    Early Today
+    Fantastic Four
+    Spider-Man: The New Animated Series
+    Studio 60 on the Sunset Strip
+    L.A. Doctors
+    The $treet
+    The 5 Mrs. Buchanans
+    North Shore
+    Courting Alex
+    Mary-Kate and Ashley in Action
+    Night Stalker
+    Thunder in Paradise
+    Tough Crowd with Colin Quinn
+    Rock Me Baby
+    Otherworld
+    See It Now
+    Tequila and Bonetti
+    Sex, Love & Secrets
+    Queen for a Day
+    Keen Eddie
+    Woops!
+    Cold Pizza
+    Capital News
+    Happy Hour
+    Tarzan: The Epic Adventures
+    The Perils of Penelope Pitstop
+    Julie
+    Starface
+    Call for Help
+    Complete Savages
+    Miami Animal Police
+    Dot Comedy
+    In Case of Emergency
+    Defenders of the Earth
+    Help Me Help You
+    Twenty Good Years
+    Skeleton Warriors
+    Wanda Does It
+    Boohbah
+    The Alvin Show
+    Miracles
+    MTV's The 70s House
+    Hey Joel
+    Tanner '88
+    Skate
+    Quack Pack
+    Road Tasted
+    E-Ring
+    Sons & Daughters
+    Baseball Tonight
+    Emily's Reasons Why Not
+    Lipshitz Saves the World
+    The Bugaloos
+    Smith
+    Mr. Lucky
+    The Underground
+    Jack & Bobby
+    The Shining
+    Roughnecks: Starship Troopers Chronicles
+    Odyssey 5
+    Survival of the Richest
+    VR.5
+    Night Flight
+    24: Conspiracy
+    Harsh Realm
+    Kissyfur
+    Dave the Barbarian
+    Wonderfalls
+    Living Dolls
+    America 2-Night
+    Traveler
+    Doggy Fizzle Televizzle
+    Supergroup
+    Mission Hill
+    Saved by the Bell: The College Years
+    Drive
+    Skunked TV
+    Wuzzles
+    Heist
+    Greed
+    Summer House
+    Austin Stories
+    Miss Match
+    The New Andy Griffith Show
+    Crusade
+    The Marvel Super Heroes
+    The Chronicle
+    Two of a Kind
+    Fastlane
+    The Adventures of Teddy Ruxpin
+    Master of Champions
+    Four Kings
+    History IQ
+    The Scooby-Doo/Dynomutt Hour
+    Dinosaucers
+    The Others
+    Monty Python's Personal Best
+    Lancelot Link, Secret Chimp
+    Cutter to Houston
+    Capitol Critters
+    Running the Halls
+    Brimstone
+    Who Wants to Be a Super Millionaire
+    Freak Show
+    Fred and Barney Meet The Thing
+    The Mickey Mouse Club
+    Tattooed Teenage Alien Fighters from Beverly Hills
+    Relativity
+    Tarzan
+    Legend
+    The Beat
+    Reunion
+    Mary Kay and Johnny
+    Dead at 21
+    Greg Behrendt's Wake Up Call
+    TransGeneration
+    Lovespring International
+    Tracker
+    Freaks and Geeks
+    Matt Helm
+    Spyder Games
+    Delta
+    The Sinbad Show
+    The Adventures of Mary-Kate & Ashley
+    The Fantastic Four
+    The Tracy Morgan Show
+    Leader Dog
+    Downtown
+    Pinky Dinky Doo
+    Taken
+    Deadline
+    Frank's Place
+    Committed
+    In Justice
+    Conviction
+    Free Ride
+    Hit Me, Baby, One More Time
+    Stroker and Hoop
+    Dino-Riders
+    Stargate Infinity
+    Sale of the Century
+    Fat Actress
+    Hercules
+    The Planet's Funniest Animals
+    My Big Fat Obnoxious Boss
+    The Apprentice: Martha Stewart
+    The Super Globetrotters
+    The Centurions
+    Fashion House
+    A Thousand and One... Americas
+    Mister Sterling
+    That '80s Show
+    Herbie, the Love Bug
+    Twenty One
+    Sanford Arms
+    Rambo
+    MSNBC Live
+    The Travels of Jaimie McPheeters
+    In a Heartbeat
+    Heartland
+    The Gary Coleman Show
+    Face to Face
+    Sons of Thunder
+    The Mystic Knights of Tir Na Nog
+    Short Circuitz
+    El Gordo y la Flaca
+    TaleSpin
+    Three Moons Over Milford
+    Paper Dolls
+    Inconceivable
+    Action
+    Welcome to Pooh Corner
+    The New Adventures of He-Man
+    It's About Time
+    Mike Hammer, Private Eye
+    Vampire High
+    Open Bar
+    Family Dog
+    Ellen's Acres
+    Leeza
+    Return of the Saint
+    Fraggle Rock: The Animated Series
+    Dice: Undisputed
+    The Book of Daniel
+    The Rich List
+    Café Americain
+    Push, Nevada
+    Desire
+    Lucy, the Daughter of the Devil
+    Big Shots
+    Eye Drops
+    Peacemakers
+    Jabberjaw
+    It's All Relative
+    As If
+    Invasion
+    Tales of the Gold Monkey
+    Cobra
+    Annette
+    TV Funhouse
+    Far Out Space Nuts
+    A New Kind of Family
+    Stripperella
+    Match Game-Hollywood Squares Hour
+    Gillette Cavalcade of Sports
+    Twins
+    Snoops
+    Abby
+    The Golden Palace
+    Watch Mr. Wizard
+    Bam's Unholy Union
+    American Morning
+    The Superman/Aquaman Hour of Adventure
+    David Rocco's Dolce Vita
+    Identity
+    Billy
+    Flying Blind
+    Get Real
+    Cavemen
+    The Winner
+    30 Seconds to Fame
+    Journeyman
+    Jacob and Joshua: Nemesis Rising
+    Payne
+    Quintuplets
+    Canterbury's Law
+    NASCAR in Primetime
+    The Will
+    Space Precinct
+    Online Nation
+    All's Fair
+    Maximum Bob
+    Arrest and Trial
+    Passport to Latin America
+    The Next Best Thing
+    SPEED Center
+    Kaz
+    Fast Money
+    Celebrity Duets
+    Best of the West
+    3 lbs
+    Watch Over Me
+    Garbage Pail Kids
+    Decisiones
+    RoboCop: Alpha Commando
+    Just Legal
+    Manimal
+    American Heiress
+    The Martian Chronicles
+    The Ellen Show
+    Deal
+    Homewrecker
+    Starship Exeter
+    Freedom
+    ESPN College Football Thursday Primetime
+    Wild Palms
+    Street Hawk
+    The Edge
+    Odd Man Out
+    Hype
+    National Bingo Night
+    Them
+    Law & Order: Trial by Jury
+    Robbery Homicide Division
+    Acceptable.tv
+    Space Ghost and Dino Boy
+    Probe
+    Love, Inc.
+    Women's Murder Club
+    Oblivious
+    K-Ville
+    Thanks
+    Exposed
+    RoboCop: The Animated Series
+    The Secret Diary of Desmond Pfeiffer
+    On the Air
+    Wake Up Call
+    Bandwagon
+    Get Ed
+    Fat March
+    Tommy Lee Goes to College
+    On the Lot
+    The Morning Show with Mike and Juliet
+    Zoobilee Zoo
+    Stump the Schwab
+    Surface
+    The Richard Pryor Show
+    Where the Girls Are
+    DanceLife
+    From the Earth to the Moon
+    Man from Atlantis
+    The Lineup
+    Space: Above and Beyond
+    Aliens in America
+    Undergrads
+    Calvin and the Colonel
+    UC: Undercover
+    God, the Devil and Bob
+    The Westerner
+    Road Rovers
+    Graffiti Rock
+    Kindred: The Embraced
+    Celebrity Paranormal Project
+    The New Ghostwriter Mysteries
+    The Herculoids
+    Too Late with Adam Carolla
+    Make the Connection
+    Prey
+    Young Americans
+    Bullseye
+    Cool McCool
+    Camp Runamuck
+    Dusty's Trail
+    Monster Squad
+    Mancuso, F.B.I.
+    The Pitts
+    Barefoot in the Park
+    Starveillance
+    Red Eye w/Greg Gutfeld
+    Platypus Man
+    FANatic
+    The Surreal Life: Fame Games
+    Buffy the Animated Series
+    Related
+    Power of 10
+    Life on Mars
+    Buzz Lightyear of Star Command
+    Archie's Weird Mysteries
+    The Magnificent Marble Machine
+    Serpico
+    Side Order of Life
+    Party Line with The Hearty Boys
+    Phenom
+    The Skatebirds
+    At the Movies
+    Live Through This
+    Giada in Paradise
+    Haunted
+    Peter Pan & the Pirates
+    Win, Lose or Draw
+    The Highwayman
+    DiResta
+    Saints & Sinners
+    Secret, Strange & True
+    Kleo the Misfit Unicorn
+    The Land Before Time
+    The Lost Room
+    The Al Morgan Show
+    Longstreet
+    King's Crossing
+    Undeclared
+    What Would You Do?
+    Masters of Science Fiction
+    Spider-Man
+    Sneak Previews
+    Big John, Little John
+    The Jake Effect
+    Body Language
+    Nerd Nation
+    Adventures in Hollyhood
+    Cake
+    Pants-Off Dance-Off
+    The Michael Richards Show
+    Ninja Turtles: The Next Mutation
+    Thief
+    Jonny Zero
+    Carpoolers
+    Commander in Chief
+    Sons of Hollywood
+    Game Over
+    Time Warped
+    Culture Shock
+    Invent This!
+    Opposite Sex
+    A Man Called Sloane
+    Curiosity Shop
+    The Power of Myth
+    Firehouse
+    Eerie, Indiana
+    Reunited: The Real World Las Vegas
+    Outlaws
+    The Trouble with Normal
+    Halfway Home
+    Tomorrow
+    The Delphi Bureau
+    Pinky, Elmyra & The Brain
+    Los Luchadores
+    Turn-On
+    Madame's Place
+    Captain Simian & the Space Monkeys
+    LAX
+    DMX: Soul of a Man
+    Show Me the Money
+    In the Womb
+    Bette
+    Midnight Money Madness
+    Martha
+    Sleepwalkers
+    The ½ Hour News Hour
+    Electra Woman and Dyna Girl
+    All About Us
+    C.O.P.S.
+    H.R. Pufnstuf
+    Knight School
+    Top Cat
+    Mercy Point
+    Highlander: The Raven
+    Video Power
+    Monster Force
+    All-American Girl
+    Roswell Conspiracies: Aliens, Myths and Legends
+    South Beach
+    Baby, I'm Back
+    First Monday
+Duration: 2 years
+    Bratz
+    Mary Hartman, Mary Hartman
+    Houston Knights
+    The Job
+    Postcards from Buster
+    ComicView
+    Sigmund and the Sea Monsters
+    Beat the Geeks
+    Starting Over
+    Carnivàle
+    Cory in the House
+    Movin' On
+    Jeremiah
+    The Fantasy Show
+    The Dick Powell Show
+    Who Wants to Be a Superhero?
+    Squirrel Boy
+    Dirt
+    Battle Dome
+    The Garry Moore Show
+    The New Scooby and Scrappy-Doo Show
+    NASCAR Racers
+    The Ashlee Simpson Show
+    Q.E.D.
+    Notes from the Underbelly
+    Jericho
+    My Little Pony
+    American Dragon: Jake Long
+    Masked Rider
+    Outside the Lines
+    Shark
+    The Tony Danza Show
+    Arnie
+    She Spies
+    Clean Sweep
+    Terminator: The Sarah Connor Chronicles
+    In a Fix
+    Cuts
+    Salute Your Shorts
+    Megas XLR
+    VR Troopers
+    Joanie Loves Chachi
+    Martial Law
+    The Legend of Prince Valiant
+    Living with Fran
+    Shaggy & Scooby-Doo Get a Clue!
+    Sledge Hammer!
+    Card Sharks
+    Around the Horn
+    The Swan
+    SWAT Kats: The Radical Squadron
+    Queer Duck
+    Baby Looney Tunes
+    Tom and Jerry Tales
+    Mr. Meaty
+    King of Cars
+    Challenge of the GoBots
+    Exosquad
+    Brandy & Mr. Whiskers
+    It's Like, You Know...
+    U-Pick Live
+    Acapulco H.E.A.T.
+    Boomtown
+    Boston Common
+    Password Plus
+    Just Jordan
+    Watching Ellie
+    I Love New York
+    The Fonz and the Happy Days Gang
+    He-Man and the Masters of the Universe
+    Beast Machines: Transformers
+    The New Fred and Barney Show
+    Trackdown
+    Harper Valley
+    Flo
+    The Richie Rich/Scooby-Doo Show and Scrappy Too!
+    Phyllis
+    Scooby's All-Star Laff-A-Lympics
+    Voltron: Defender of the Universe
+    Amazing Stories
+    F Troop
+    Philip Marlowe, Private Eye
+    Mrs. Columbo
+    The New Scooby-Doo Movies
+    Jack & Jill
+    The Sonny & Cher Show
+    The Real Adventures of Jonny Quest
+    Taina
+    Really Wild Animals
+    1 Day With
+    Inside Edition
+    The Restaurant
+    Jack's Big Music Show
+    Hope and Gloria
+    A Nero Wolfe Mystery
+    October Road
+    Viva Piñata
+    Mega Man
+    Wow! Wow! Wubbzy!
+    Banacek
+    Eli Stone
+    Spellbinder
+    Joey
+    Andy Richter Controls the Universe
+    Revolution
+    Krypto the Superdog
+    Wonder Showzen
+    Sheep in the Big City
+    The Agency
+    Frisky Dingo
+    ECW on TNN
+    The Adventures of Twizzle
+    Space Cases
+    Phil of the Future
+    Fillmore!
+    Ham on the Street
+    Joan of Arcadia
+    Malibu, CA
+    My Dad the Rock Star
+    Blue Collar TV
+    Science Fiction Theatre
+    C.P.O. Sharkey
+    Justice League
+    Kraft Suspense Theatre
+    WWE Experience
+    Kappa Mikey
+    Jenna's American Sex Star
+    Mighty Max
+    The Munsters
+    Men in Trees
+    Super Force
+    How to Survive a Marriage
+    Whatever Happened to... Robot Jones?
+    USA High
+    Pet Alien
+    Flight 29 Down
+    The Good Guys
+    Histeria!
+    Rome
+    George and Martha
+    The Critic
+    A.T.O.M. - Alpha Teens on Machines
+    Baywatch Nights
+    Beg, Borrow & Deal
+    2 Stupid Dogs
+    Checkmate
+    Loonatics Unleashed
+    Star Trek: The Animated Series
+    The Nick Cannon Show
+    The Comeback
+    Sports Night
+    Phantom 2040
+    Class of 3000
+    Flamingo Road
+    Mysterious Ways
+    Kenny the Shark
+    Scariest Places on Earth
+    The Single Guy
+    Darcy's Wild Life
+    Sanford
+    Big Bad Beetleborgs
+    The Torkelsons
+    101 Dalmatians: The Series
+    Life with Bonnie
+    Wishbone
+    Cartoon Planet
+    Tru Calling
+    Scout's Safari
+    Hi Honey, I'm Home!
+    The War at Home
+    Grown Ups
+    Movie Surfers
+    Noah's Arc
+    War of the Worlds
+    The Loop
+    Exit 57
+    Fatherhood
+    The Head
+    Maximum Exposure
+    Goof Troop
+    The Ripping Friends
+    The Zack Files
+    The Legend of Tarzan
+    L.A. Heat
+    Huff
+    Lilo & Stitch: The Series
+    A Cook's Tour
+    Dark Angel
+    Sonic the Hedgehog
+    Sleeper Cell
+    The Montel Williams Show
+    Dynomutt: Dog Wonder
+    Buck Rogers in the 25th Century
+    The Pebbles and Bamm-Bamm Show
+    The Sharon Osbourne Show
+    Good Morning, Miami
+    Degrassi Unscripted
+    Dead Like Me
+    Between Brothers
+    The Oblongs
+    Bosom Buddies
+    Frankenstein, Jr. and The Impossibles
+    The World Series of Pop Culture
+    Ned and Stacey
+    Sparks
+    Surfside 6
+    Toopy and Binoo
+    Off Centre
+    Homefront
+    Tom Goes to the Mayor
+    General Hospital: Night Shift
+    Web Junk 20
+    Salvage 1
+    Where I Live
+    Samantha Who?
+    Flight of the Conchords
+    The Wayne Brady Show
+    Two-A-Days
+    Politically Incorrect
+    Emergency +4
+    Fantastic Four
+    The Ropers
+    The New Adventures of Gilligan
+    Crime Story
+    AfterMASH
+    The Riches
+    Your World with Neil Cavuto
+    Growing Up Creepie
+    Little Einsteins
+    The Dating Game
+    Iron Man
+    Popular
+    The Bob Clampett Show
+    Angie
+    True Colors
+    Clifford's Puppy Days
+    The Wubbulous World of Dr. Seuss
+    Growing Up Gotti
+    Captain Z-Ro
+    Murder One
+    VH1 ILL-ustrated
+    Chronicle
+    Land of the Giants
+    The Singing Bee
+    Masters of Horror
+    Star Wars Vintage: Ewoks
+    Strip Mall
+    Beautiful People
+    What About Brian
+    Lil' Bush
+    My Friends Tigger & Pooh
+    Dennis the Menace
+    The Bill Cosby Show
+    Jake in Progress
+    Mickey Spillane's Mike Hammer
+    Beat the Clock
+    Linus the Lionhearted
+    omg! Insider
+    Invader ZIM
+    Car 54, Where Are You?
+    Teacher's Pet
+    240-Robert
+    Life
+    The Bozo Super Sunday Show
+    Friday Night Videos
+    Passion Cove
+    Maya & Miguel
+    Press Your Luck
+    Beverly Hills Bordello
+    Full House: Rags to Riches
+    Catscratch
+    Significant Others
+    The Spectacular Spider-Man
+    Yin Yang Yo!
+    Central Park West
+    The Pirates of Dark Water
+    World's Wildest Police Videos
+    Davey and Goliath
+    Dirty Sexy Money
+    Tonight Starring Steve Allen
+    The Secret Files of the Spy Dogs
+    Linc's
+    Where in Time Is Carmen Sandiego?
+    Legion of Super Heroes
+    Inspector Gadget
+    SuperNews!
+    The Flintstone Kids
+    Rick & Steve: The Happiest Gay Couple in All the World
+    Jack of All Trades
+    Summerland
+    Whammy! The All-New Press Your Luck
+    Zoboomafoo
+    Time Trax
+    Evil Con Carne
+    Campus Ladies
+    We Got It Made
+    It's a Big Big World
+    Oliver Beene
+    Cro
+    Mike, Lu & Og
+    Rock Star
+    Stacked
+    Freakazoid!
+    American Inventor
+    Time Squad
+    Stanley
+Duration: 3 years
+    What's Happening Now!!
+    The Famous Jett Jackson
+    Newlyweds: Nick and Jessica
+    Titus
+    My Life as a Teenage Robot
+    Kyle XY
+    Hi Hi Puffy AmiYumi
+    Duck Dodgers
+    Star Trek
+    Avatar: The Last Airbender
+    Dream Job
+    Legends of the Hidden Temple
+    WWE Bottom Line
+    Maniac Mansion
+    The Amanda Show
+    Animal Cops: Detroit
+    Ӕon Flux
+    The Life and Times of Juniper Lee
+    Talkshow with Spike Feresten
+    The Brak Show
+    Batman Beyond
+    Higglytown Heroes
+    Bordertown
+    Pensacola: Wings of Gold
+    Shining Time Station
+    The Proud Family
+    Dungeons & Dragons
+    Veronica's Closet
+    TNA Xplosion
+    Wild West Tech
+    The Young Indiana Jones Chronicles
+    Xiaolin Showdown
+    Once and Again
+    What's New, Scooby-Doo?
+    Chappelle's Show
+    Greg the Bunny
+    Son of the Beach
+    The Book of Pooh
+    The Joe Schmo Show
+    Spenser: For Hire
+    Duet
+    The Sarah Silverman Program.
+    Burke's Law
+    B. J. and the Bear
+    As the World Turns
+    Scooby-Doo, Where Are You!
+    Liquid Television
+    Action League Now!
+    Spider-Man and His Amazing Friends
+    Father Dowling Mysteries
+    Hardcastle and McCormick
+    Yo Momma
+    The Norm Show
+    Dumbo's Circus
+    Mutant X
+    Spider-Man
+    Future Weapons
+    Deadwood
+    Lady Chatterley's Stories
+    Kung Fu
+    Oh Yeah! Cartoons
+    Hope & Faith
+    The Adventures of Tintin
+    30 Days
+    Dragon Tales
+    Ned's Declassified School Survival Guide
+    CatDog
+    What a Cartoon!
+    Search for Tomorrow
+    Chip 'n' Dale Rescue Rangers
+    The Young Riders
+    Sue Thomas: F.B.Eye
+    Trading Spouses
+    Just Deal
+    Honey, I Shrunk the Kids: The TV Show
+    The Guardian
+    Gargoyles
+    Dante's Cove
+    As Told by Ginger
+    Johnny and the Sprites
+    Flavor of Love
+    Beyond the Break
+    Braceface
+    Jackass
+    Captain N: The Game Master
+    The Lucy–Desi Comedy Hour
+    My Two Dads
+    What's Happening!!
+    Tutenstein
+    Tiny Toon Adventures
+    Work Out
+    The Greatest American Hero
+    The Twilight Zone
+    Twin Peaks
+    Most Evil
+    Strangers with Candy
+    So Weird
+    Keyshia Cole: The Way It Is
+    Gilligan's Island
+    Eve
+    This Week in Politics
+    South of Nowhere
+    Rocket Power
+    The Showbiz Show with David Spade
+    Star Gazers
+    The Flying Nun
+    Robotech
+    Jumanji
+    Just the Ten of Us
+    The Adventures of Jimmy Neutron: Boy Genius
+    Land of the Lost
+    Sunset Beach
+    Crime & Punishment
+    Friday the 13th: The Series
+    seaQuest DSV
+    Brotherhood
+    Batman
+    The Bionic Woman
+    Smart Guy
+    Mickey Mouse Works
+    Danny Phantom
+    Beauty and the Beast
+    The Jetsons
+    My Secret Identity
+    Disney's House of Mouse
+    How the West Was Won
+    The Bill Engvall Show
+    Doctor Doctor
+    The Little Mermaid
+    Aladdin
+    Hearts Afire
+    Making the Band
+    Perfect Hair Forever
+    Ace Ventura: Pet Detective
+    The State
+    Prom Queen
+    Dragon Booster
+    Flipper
+    WWE Confidential
+    LateLine
+    The Adventures of Pete & Pete
+    Love of Life
+    The Hardy Boys / Nancy Drew Mysteries
+    Unfabulous
+    Shootout!
+    Parker Lewis Can't Lose
+    12 oz. Mouse
+    Lost in Space
+    Texas
+    The Chris Isaak Show
+    Country Fried Home Videos
+    Star Wars: Clone Wars
+    Even Stevens
+    Women: Stories of Passion
+    Jem
+    Rude Awakening
+    North and South
+    T. and T.
+    Rescue Heroes
+    Alias Smith and Jones
+    Biker Mice from Mars
+    Darkwing Duck
+    Soul Train
+    The Andy Milonakis Show
+    American Dreams
+    Noah's Island
+    One World
+    Laguna Beach
+    Horseland
+    Forever Knight
+    North Mission Road
+    Chaotic
+    Airline
+    The Naked Brothers Band
+    My Favorite Martian
+    Rap City
+    Hi-Jinks
+    In the Mix
+    Clueless
+    Star Trek: Odyssey
+    Disney's Really Short Report
+    Weakest Link
+    The Search for the Funniest Mom in America
+    Engaged and Underage
+    PB&J Otter
+    Life with Louie
+    8 Simple Rules... for Dating My Teenage Daughter
+    The New Dick Van Dyke Show
+    Wonder Woman
+    C Bear and Jamal
+    Superman: The Animated Series
+    Night Gallery
+    Pet Star
+    Riptide
+    Herman's Head
+    Millennium
+Duration: 4 years
+    Strange Days at Blake Holsey High
+    What I Like About You
+    Two Guys and a Girl
+    Wildboyz
+    Malcolm & Eddie
+    Boston Public
+    Less than Perfect
+    Bear in the Big Blue House
+    My Gym Partner's a Monkey
+    The Man from U.N.C.L.E.
+    Deep Sea Detectives
+    Moral Orel
+    Picket Fences
+    The Many Loves of Dobie Gillis
+    Everybody Hates Chris
+    The District
+    Courageous Cat and Minute Mouse
+    Voyage to the Bottom of the Sea
+    Evening Shade
+    Star Trek: Enterprise
+    Harvey Birdman, Attorney at Law
+    Still Standing
+    WWE Afterburn
+    A Pup Named Scooby-Doo
+    The Osbournes
+    KaBlam!
+    WWE Velocity
+    Countdown with Keith Olbermann
+    Kung Fu: The Legend Continues
+    Mr. Show with Bob and David
+    Rocko's Modern Life
+    Half & Half
+    Metalocalypse
+    X-Men: Evolution
+    Tarzan, Lord of the Jungle
+    Welcome Back, Kotter
+    WCW Thunder
+    DuckTales
+    The John Larroquette Show
+    I Wanna Be a Soap Star
+    Lincoln Heights
+    WKRP in Cincinnati
+    Extreme Makeover
+    The Rookies
+    The Huckleberry Hound Show
+    Suddenly Susan
+    Nickelodeon GUTS
+    The Sonny & Cher Comedy Hour
+    Men in Black: The Series
+    Duckman
+    Greek
+    Sanctuary
+    The Brothers García
+    Tales from the Darkside
+    Veronica Mars
+    thirtysomething
+    The 4400
+    Static Shock
+    All of Us
+    Robotboy
+    Starsky & Hutch
+    'Til Death
+    Out of This World
+    The Tracey Ullman Show
+    Heroes
+    The Sentinel
+    Early Edition
+    Four Star Playhouse
+    The Pretender
+    Doogie Howser, M.D.
+    Zoey 101
+    Lexx
+    LazyTown
+    Caroline in the City
+    Kenan & Kel
+    Meerkat Manor
+    Everwood
+    Hogan Knows Best
+    This Week
+    Nanny 911
+    Ed
+    Chico and the Man
+    Battlestar Galactica
+    ThunderCats
+    Batman: The Animated Series
+    Courage the Cowardly Dog
+    The New Adventures of Winnie the Pooh
+    Drake & Josh
+    Route 66
+    The Tyra Banks Show
+    Airwolf
+    ¿Qué Pasa, USA?
+    The Care Bears
+    Home Movies
+    The Division
+    Pinky and the Brain
+    China Beach
+    My Name Is Earl
+    The Unit
+    Knight Rider
+    Kim Possible
+    Johnny Bravo
+    Aaahh!!! Real Monsters
+    Wildfire
+    Mind of Mencia
+    Mork & Mindy
+    Monster House
+    Punky Brewster
+    The Boondocks
+    The O.C.
+    Profiler
+    Tracey Takes On...
+    The New Alfred Hitchcock Presents
+    The Untouchables
+    Cybill
+    Felicity
+    Small Wonder
+    The Tudors
+    BeastMaster
+    The Cramp Twins
+    Lloyd in Space
+    Richie Rich
+    Sensing Murder
+    Superjail!
+    Cheap Seats
+    Gullah Gullah Island
+    Baretta
+    The Weekenders
+    Soap
+    Wizards of Waverly Place
+    Super Robot Monkey Team Hyperforce Go!
+    Scarecrow and Mrs. King
+    Any Day Now
+    Major Dad
+    $40 a Day
+    The Angry Beavers
+    Cow and Chicken
+    The Janice Dickinson Modeling Agency
+    Great Hotels
+    Cities of the Underworld
+    Dinosaurs
+    Naked City
+    Donny & Marie
+    Where on Earth is Carmen Sandiego?
+    Ghostwriter
+    Mickey Mouse Clubhouse
+    Romeo!
+    My Boys
+    New York Undercover
+    Three Sheets
+    Double Dare
+    UFO Files
+    Snorks
+    The Transformers
+    The Equalizer
+    Dexter's Laboratory
+    Tom & Jerry Kids Show
+    Archie Bunker's Place
+    Beetlejuice
+    The Secret World of Alex Mack
+    While You Were Out
+    V.I.P.
+    Anime Unleashed
+    Solitary
+Duration: 5 years
+    In the House
+    Animaniacs
+    Pacific Blue
+    All Grown Up!
+    I Am Weasel
+    La Femme Nikita
+    Lingo
+    Martin
+    Jackie Chan Adventures
+    Clarissa Explains It All
+    Ellen
+    California Dreams
+    Brothers and Sisters
+    Scare Tactics
+    Sightings
+    Sealab 2021
+    One on One
+    Lou Grant
+    The Ren & Stimpy Show
+    Hey Arnold!
+    The Days and Nights of Molly Dodd
+    Remington Steele
+    Renegade
+    Family Affair
+    Fetch! with Ruff Ruffman
+    Camp Lazlo
+    Dinner for Five
+    Charles in Charge
+    The Incredible Hulk
+    Teen Titans
+    Rhoda
+    Beauty and the Geek
+    NBC Nightly News
+    Spider-Man
+    Where in the World Is Carmen Sandiego?
+    That's Incredible!
+    Maverick
+    The Bullwinkle Show
+    December Bride
+    T. J. Hooker
+    Truth or Consequences
+    Red Shoe Diaries
+    Six Feet Under
+    Quick Fix Meals with Robin Miller
+    Tim and Eric Awesome Show, Great Job!
+    BattleBots
+    Weird Travels
+    Pros vs. Joes
+    Breaking Bad
+    Hell on Wheels
+    The Wire
+    21 Jump Street
+    Chuck
+    Ally McBeal
+    Person of Interest
+    Queer Eye for the Straight Guy
+    The A-Team
+    Boardwalk Empire
+    The Bernie Mac Show
+    Go, Diego, Go!
+    Sliders
+    I Dream of Jeannie
+    The Six Million Dollar Man
+    Ghost Whisperer
+    Providence
+    Fringe
+    The Odd Couple
+    Peep and the Big Wide World
+    Love, American Style
+    Phineas and Ferb
+    Miami Vice
+    227
+    Moonlighting
+    Pardon the Interruption
+    That Girl
+    Alias
+    Silver Spoons
+    Hey Dude
+    The Batman
+    The Dick Van Dyke Show
+    The Brady Bunch
+    Daria
+    The Arsenio Hall Show
+    Tortellini Western
+    Stargate Atlantis
+    Prison Break
+    Taxi
+    Viva La Bam
+    The Wayans Bros.
+    For Your Love
+    The Jamie Foxx Show
+    Las Vegas
+    The Wild Thornberrys
+    Highway to Heaven
+    The Streets of San Francisco
+    106 & Park
+    Gomer Pyle, U.S.M.C.
+    Angel
+    Head of the Class
+    My Wife and Kids
+    Samurai Jack
+    The Screen Savers
+    The Contender
+    Soul Food
+    Earth: Final Conflict
+    Fraggle Rock
+    MXC
+    Queer As Folk
+    Andromeda
+    Hart to Hart
+    Babylon 5
+    Icons
+    Fury
+    Grim & Evil
+    Grace Under Fire
+    Eek! The Cat
+    Charlie's Angels
+    Dharma & Greg
+    Hotel
+    Bill Nye The Science Guy
+    Kojak
+    Hannity & Colmes
+    The Parkers
+    City Guys
+    Room 222
+    The Commish
+    Saturday Night Football
+    WWE ECW
+    Nick News with Linda Ellerbee
+    The Parent 'Hood
+    NewsRadio
+    Square One Television
+    Weird Science
+    The Mod Squad
+    Quantum Leap
+    Living Single
+    Figure It Out
+    Friday Night Lights
+    Farscape
+    Trick My Truck
+    Big Love
+    Combat!
+    Eight Is Enough
+Duration: 6 years
+    St. Elsewhere
+    A Different World
+    Sex and the City
+    Good Times
+    3rd Rock from the Sun
+    Monster Garage
+    Mister Ed
+    Nash Bridges
+    Mr. Belvedere
+    Captain Planet and the Planeteers
+    Numb3rs
+    CHiPs
+    Third Watch
+    The Powerpuff Girls
+    Green Acres
+    Reba
+    Ed, Edd n Eddy
+    The Surreal Life
+    The Rockford Files
+    77 Sunset Strip
+    Kate & Allie
+    The Colgate Comedy Hour
+    Dream On
+    Essence of Emeril
+    The Sopranos
+    Gossip Girl
+    Glee
+    House of Cards
+    Justified
+    The Dead Zone
+    Here's Lucy
+    Recess
+    Kathy Griffin: My Life on the D-List
+    Johnny Test
+    Fame
+    Foster's Home for Imaginary Friends
+    The Fresh Prince of Bel-Air
+    Disney's Adventures of the Gummi Bears
+    Pimp My Ride
+    Nashville Star
+    The Situation Room With Wolf Blitzer
+    The Bob Newhart Show
+    The Flintstones
+    The Larry Sanders Show
+    Judging Amy
+    Mama's Family
+    The Lucy Show
+    Reno 911!
+    Maude
+    The Nanny
+    Spin City
+    Dawson's Creek
+    Crossing Jordan
+    Celebrity Deathmatch
+    Sanford and Son
+    Dr. Katz, Professional Therapist
+    Rolie Polie Olie
+    Codename: Kids Next Door
+    Hang Time
+    Endurance
+    I Love Lucy
+    Totally Spies!
+    WWE Tough Enough
+    Bananas in Pyjamas
+    Private Practice
+    Oz
+    Next
+    George Lopez
+    The L Word
+    Moesha
+    Zoom
+    Sister, Sister
+    Too Close for Comfort
+    NOVA scienceNOW
+    Webster
+    Biker Build-Off
+    Hogan's Heroes
+    The Steve Harvey Show
+    Run's House
+    Party of Five
+    Northern Exposure
+    Dr. Quinn, Medicine Woman
+Duration: 7 years
+    Medium
+    Growing Pains
+    Buffy the Vampire Slayer
+    Arliss
+    Animal Precinct
+    Fear Factor
+    Doug
+    The Dukes of Hazzard
+    Mad About You
+    Family Ties
+    Muppet Babies
+    Saved by the Bell: The New Class
+    Star Trek: Deep Space Nine
+    Sabrina, the Teenage Witch
+    Star Trek: The Next Generation
+    The FBI Files
+    The West Wing
+    Designing Women
+    Primetime
+    The Grim Adventures of Billy and Mandy
+    Cheyenne
+    Best Week Ever
+    Trapper John, M.D.
+    Star Trek: Hidden Frontier
+    Down to Earth
+    Mad Men
+    Californication
+    Marvel's Agents of S.H.I.E.L.D.
+    Sons of Anarchy
+    The Good Wife
+    Ray Donovan
+    The Closer
+    The Shield
+    Elementary
+    New Girl
+    Orange Is the New Black
+    The Rosie O'Donnell Show
+    The Golden Girls
+    Boy Meets World
+    Bobby's World
+    WCW Monday Nitro
+    Benson
+    Star Trek: Voyager
+    Malcolm in the Middle
+    Crank Yankers
+    Cold Case
+    Teenage Mutant Ninja Turtles
+    The Real Ghostbusters
+    Tales from the Crypt
+    The Venture Bros.
+    Without a Trace
+    Step by Step
+    Rules of Engagement
+    CNN Presents
+    MacGyver
+    Empty Nest
+    Are You Afraid of the Dark?
+    CNN Special Investigations Unit
+    The Mary Tyler Moore Show
+    Burn Notice
+    Today's Special
+    Veep
+    3-2-1 Contact
+    Gene Simmons: Family Jewels
+    Marcus Welby, M.D.
+    Petticoat Junction
+    Dr. 90210
+    In Search of...
+    Parental Control
+    Nip/Tuck
+    Hill Street Blues
+    Medical Center
+    Star Wars: The Clone Wars
+    Cagney & Lacey
+    Mission: Impossible
+    Melrose Place
+    DragonflyTV
+Duration: 8 years
+    That '70s Show
+    Dora the Explorer
+    WCW Saturday Night
+    The Andy Griffith Show
+    Weeds
+    Nightline
+    The Midnight Special
+    Penn & Teller: Bullshit!
+    Access Hollywood
+    Jim Rome Is Burning
+    Texaco Star Theater
+    Barnaby Jones
+    Desperate Housewives
+    Who's the Boss?
+    Magnum, P.I.
+    L.A. Law
+    In the Heat of the Night
+    The Jackie Gleason Show
+    Kunoichi
+    Game of Thrones
+    Dexter
+    Castle
+    Homeland
+    Arrow
+    House
+    Psych
+    Home Improvement
+    Monk
+    The Cosby Show
+    According to Jim
+    Perfect Strangers
+    Dog the Bounty Hunter
+    Charmed
+    Entourage
+    Simon & Simon
+    Alvin and the Chipmunks
+    Quincy, M.E.
+    Girlfriends
+    Diff'rent Strokes
+    Wings
+    Face the Nation
+    Diagnosis: Murder
+    Three's Company
+    Mannix
+    Storm Stories
+    Newhart
+    The Practice
+    Laverne & Shirley
+    Silk Stalkings
+    Barney Miller
+    House of Payne
+    Omnibus
+    Dragnet
+    Solid Gold
+    Mail Call
+    Full House
+Duration: 9 years
+    Falcon Crest
+    The Drew Carey Show
+    Night Court
+    The Game
+    One Tree Hill
+    Kids Incorporated
+    Alice
+    Futurama
+    Extreme Makeover: Home Edition
+    Super Friends
+    How I Met Your Mother
+    Seinfeld
+    The Middle
+    Last Comic Standing
+    Little House on the Prairie
+    The Facts of Life
+    All in the Family
+    The Beverly Hillbillies
+    24
+    Matlock
+    Everybody Loves Raymond
+    One Day at a Time
+    The F.B.I.
+    Touched by an Angel
+    The Office
+    Punk'd
+    CSI: NY
+    Coach
+    Family Matters
+    The Universe
+    Soundstage
+    Rugrats
+    Dynasty
+    Walker, Texas Ranger
+    Perry Mason
+    MegaStructures
+    The King of Queens
+    Xplay
+Duration: 10 years
+    Teenage Mutant Ninja Turtles
+    Ace of Cakes
+    Columbo
+    Santa Barbara
+    CSI: Miami
+    Friends
+    Animal Cops: Houston
+    Overhaulin'
+    The Love Boat
+    Mystery Science Theater 3000
+    Beverly Hills, 90210
+    Who Wants to Be a Millionaire?
+    Space Ghost Coast to Coast
+    Roseanne
+    Murphy Brown
+    Trading Spaces
+    All That
+    Dinner: Impossible
+    Studio One
+    JAG
+    Between the Lions
+Duration: 11 years
+    Sidewalks: Video Nite
+    Cheers
+    Def Comedy Jam
+    Ghost Hunters
+    WWF Wrestling Challenge
+    Larry King Live
+    Robot Chicken
+    M*A*S*H
+    Charlie Rose
+    The Danny Thomas Show
+    The Carol Burnett Show
+    Happy Tree Friends
+    Made
+    Modern Family
+    The Walking Dead
+    Ricki Lake
+    The Jeffersons
+    Dirty Jobs
+    The Early Show
+    Frasier
+    Ice Road Truckers
+    Happy Days
+    The X-Files
+    The Arthur Murray Party
+    Married... with Children
+    The Colbert Report
+Duration: 12 years
+    NYPD Blue
+    Aqua Teen Hunger Force
+    Murder, She Wrote
+    Days of Our Lives
+    Paula's Home Cooking
+    American Horror Story
+    The Big Bang Theory
+    My Three Sons
+    Bones
+    Hawaii Five-O
+    Two and a Half Men
+    Dark Shadows
+    What Not to Wear
+    Everyday Italian
+    Cyberchase
+    A Haunting
+    Emeril Live
+Duration: 13 years
+    The Soup
+    SpongeBob SquarePants
+    Squidbillies
+    PBS NewsHour
+    King of the Hill
+    Iron Chef America
+    Guy's Big Bite
+Duration: 14 years
+    Dallas
+    Unsolved Mysteries
+    Untold Stories of the ER
+    The Adventures of Ozzie and Harriet
+    Bonanza
+    Rachael Ray
+    Knots Landing
+    Road Rules
+    History's Mysteries
+    E! True Hollywood Story
+Duration: 15 years
+    Curious George
+    All My Children
+    EP Daily
+    CSI: Crime Scene Investigation
+    Supernatural
+    Fox News Sunday
+    The Celebrity Apprentice
+    American Idol
+    Football Night in America
+Duration: 16 years
+    Port Charles
+    WWF Superstars Of Wrestling
+    MythBusters
+    America's Most Wanted
+    Sidewalks Entertainment
+    It's Always Sunny in Philadelphia
+    Criminal Minds
+Duration: 17 years
+    How Do They Do It?
+    So You Think You Can Dance
+Duration: 18 years
+    The Biggest Loser
+    Nick Cannon Presents: Wild 'N Out
+    The Jerry Springer Show
+Duration: 19 years
+    The Ellen DeGeneres Show
+    One Life to Live
+    Grey's Anatomy
+    Project Runway
+    Deadliest Catch
+Duration: 20 years
+    Let's Make a Deal
+    American Dad!
+    The Bachelorette
+    Gunsmoke
+Duration: 21 years
+    Jimmy Kimmel Live!
+    Hell's Kitchen
+    The Tonight Show with Jay Leno
+    Anderson Cooper 360°
+    Case Closed
+Duration: 22 years
+    Inside the Actors Studio
+    Late Show with David Letterman
+    Law & Order
+    Family Guy
+    20/20
+Duration: 23 years
+    Family Feud
+    Hee Haw
+Duration: 24 years
+    Dateline
+    Little People, Big World
+    America's Next Top Model
+    Maury
+    60 Minutes
+    Law & Order: Special Victims Unit
+Duration: 25 years
+    WWE SmackDown
+    Arthur
+    30 Minute Meals
+    Judge Judy
+Duration: 26 years
+    The People's Court
+    South Park
+    The View
+Duration: 27 years
+    48 Hours
+Duration: 28 years
+    The Bachelor
+Duration: 29 years
+    The Daily Show
+Duration: 30 years
+    ABC World News
+    The Price Is Right
+    Power Rangers
+Duration: 31 years
+    Mister Rogers' Neighborhood
+    The Ultimate Fighter
+    Dancing with the Stars
+    The Tonight Show Starring Johnny Carson
+Duration: 32 years
+    General Hospital
+Duration: 34 years
+    CBS News Sunday Morning
+    Walt Disney's Wonderful World of Color
+Duration: 35 years
+    The Simpsons
+    American Experience
+    LIVE with Kelly and Mark
+    Cops
+Duration: 38 years
+    The Challenge
+    Captain Kangaroo
+Duration: 39 years
+    Jeopardy!
+Duration: 40 years
+    Wheel of Fortune
+Duration: 41 years
+    Entertainment Tonight
+Duration: 42 years
+    Frontline
+Duration: 44 years
+    This Old House
+Duration: 46 years
+    Diners, Drive-Ins and Dives
+Duration: 48 years
+    Saturday Night Live
+Duration: 50 years
+    Good Morning America
+    The Young and the Restless
+    Dick Clark's New Year's Rockin' Eve with Ryan Seacrest
+    NOVA
+Duration: 53 years
+    Sesame Street
+Duration: 61 years
+    CBS Evening News
+Duration: 63 years
+    Tomorrow
+    Yesterday
+
+S: SHOWS WITH DURATION 63 YEARS
+    Tomorrow
+    Yesterday
